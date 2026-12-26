@@ -1,0 +1,63 @@
+# Configuration privée. Les exemples sans valeur réelle peuvent être suivis.
+.env
+.env.*
+!.env.example
+*.local
+application-local*.properties
+application-local*.yml
+application-local*.yaml
+**/secrets/
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+.npmrc
+
+# Données locales, exports et sauvegardes. Conserver les migrations SQL.
+**/private-data/
+**/imports/
+**/exports/
+**/backups/
+**/pgdata/
+*.dump
+*.backup
+*.sql.gz
+*.sqlite*
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+
+# Angular, Node et tests de navigateur
+node_modules/
+.angular/
+dist/
+coverage/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+cypress.env.json
+npm-debug.log*
+
+# Java, Maven et Gradle
+target/
+.gradle/
+build/
+*.class
+*.war
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Poste de travail
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+.DS_Store
+Thumbs.db
+~$*
